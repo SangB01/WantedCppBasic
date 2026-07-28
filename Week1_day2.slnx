@@ -2,5 +2,7 @@
   <Configurations>
     <Platform Name="x64" />
   </Configurations>
+  <Project Path="BuildProcess/BuildProcess.vcxproj" Id="0d79f99a-833c-48ab-99dc-b0875f10ca66" />
   <Project Path="ConsoleInput/ConsoleInput.vcxproj" Id="a832cce1-a80f-4c8a-84c8-d43c27451337" />
+  <Project Path="Pointer/Pointer.vcxproj" Id="c08c0fd0-2f88-46c4-9d07-8ff53576d90d" />
 </Solution>

@@ -10,7 +10,28 @@ void Release(int* t) // -> int** t
 	}
 }
 
+// 두 변수의 값을 서로 교환하는 함수 swap
+void Swap(int* a, int* b)
+{
+	int temp = *a;
+	*a = *b;
+	*b = temp;
+}
+
+// 레퍼런스를 활용한 swap
+void SwapRef(int& a, int& b) {
+	int temp = a;
+	a = b;
+	b = temp;
+}
+
 int main() {
+	// 두 수를 교환
+	int numberA = 10;
+	int numberB = 20;
+	//Swap(&numberA, &numberB);
+	SwapRef(numberA, numberB);
+	
 	int var = 8;
 	int* ptr = &var;
 

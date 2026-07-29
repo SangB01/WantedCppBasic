@@ -6,6 +6,7 @@
   <Project Path="BuildProcess/BuildProcess.vcxproj" Id="0d79f99a-833c-48ab-99dc-b0875f10ca66" />
   <Project Path="Class/Class.vcxproj" Id="cdbabae2-50c4-494a-b9b3-9bea4f2719b0" />
   <Project Path="ConsoleInput/ConsoleInput.vcxproj" Id="a832cce1-a80f-4c8a-84c8-d43c27451337" />
+  <Project Path="ForwardDeclaration/ForwardDeclaration.vcxproj" Id="9f69e22c-65a8-4b89-a017-e5625dfbab67" />
   <Project Path="Pointer/Pointer.vcxproj" Id="c08c0fd0-2f88-46c4-9d07-8ff53576d90d" />
   <Project Path="Proble,1/Proble,1.vcxproj" Id="c6d1a553-af43-4b9d-ab4d-b526f97154d1" />
   <Project Path="String/String.vcxproj" Id="9111e19f-d57a-4c36-9cb7-5ca31b2e86f1" />

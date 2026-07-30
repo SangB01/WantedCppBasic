@@ -5,10 +5,13 @@
   <Project Path="Array/Array.vcxproj" Id="e0ab18d1-b9dd-4470-829a-db5f12330912" />
   <Project Path="BuildProcess/BuildProcess.vcxproj" Id="0d79f99a-833c-48ab-99dc-b0875f10ca66" />
   <Project Path="Class/Class.vcxproj" Id="cdbabae2-50c4-494a-b9b3-9bea4f2719b0" />
+  <Project Path="ClassInheritance/ClassInheritance.vcxproj" Id="b44f1e80-6628-4b1b-84b4-fea569d895ae" />
   <Project Path="ConsoleInput/ConsoleInput.vcxproj" Id="a832cce1-a80f-4c8a-84c8-d43c27451337" />
+  <Project Path="CopyConstructor/CopyConstructor.vcxproj" Id="c955342f-6078-44de-a994-fb7fae29abd4" />
   <Project Path="ForwardDeclaration/ForwardDeclaration.vcxproj" Id="9f69e22c-65a8-4b89-a017-e5625dfbab67" />
   <Project Path="Pointer/Pointer.vcxproj" Id="c08c0fd0-2f88-46c4-9d07-8ff53576d90d" />
   <Project Path="Proble,1/Proble,1.vcxproj" Id="c6d1a553-af43-4b9d-ab4d-b526f97154d1" />
   <Project Path="String/String.vcxproj" Id="9111e19f-d57a-4c36-9cb7-5ca31b2e86f1" />
   <Project Path="test/test.vcxproj" Id="4b97fd42-688e-4f9b-87fc-4dc3dd2d3266" />
+  <Project Path="Virtual/Virtual.vcxproj" Id="f15543db-3a06-4543-a48c-ea37c346ea5b" />
 </Solution>

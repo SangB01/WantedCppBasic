@@ -9,8 +9,10 @@
   <Project Path="ConsoleInput/ConsoleInput.vcxproj" Id="a832cce1-a80f-4c8a-84c8-d43c27451337" />
   <Project Path="CopyConstructor/CopyConstructor.vcxproj" Id="c955342f-6078-44de-a994-fb7fae29abd4" />
   <Project Path="ForwardDeclaration/ForwardDeclaration.vcxproj" Id="9f69e22c-65a8-4b89-a017-e5625dfbab67" />
+  <Project Path="OperatorOverloading/OperatorOverloading.vcxproj" Id="e5d98af0-28a3-47db-bf1c-45a3a5f69235" />
   <Project Path="Pointer/Pointer.vcxproj" Id="c08c0fd0-2f88-46c4-9d07-8ff53576d90d" />
   <Project Path="Proble,1/Proble,1.vcxproj" Id="c6d1a553-af43-4b9d-ab4d-b526f97154d1" />
+  <Project Path="Static/Static.vcxproj" Id="ffcdb64d-bf7f-4fe0-a62c-b857af24f22f" />
   <Project Path="String/String.vcxproj" Id="9111e19f-d57a-4c36-9cb7-5ca31b2e86f1" />
   <Project Path="test/test.vcxproj" Id="4b97fd42-688e-4f9b-87fc-4dc3dd2d3266" />
   <Project Path="Virtual/Virtual.vcxproj" Id="f15543db-3a06-4543-a48c-ea37c346ea5b" />

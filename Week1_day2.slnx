@@ -15,9 +15,12 @@
   <Project Path="Pointer/Pointer.vcxproj" Id="c08c0fd0-2f88-46c4-9d07-8ff53576d90d" />
   <Project Path="Proble,1/Proble,1.vcxproj" Id="c6d1a553-af43-4b9d-ab4d-b526f97154d1" />
   <Project Path="RTTI/RTTI.vcxproj" Id="0d2688d1-fcd4-4c52-8cf7-49e171f1772d" />
+  <Project Path="SharedPtr/SharedPtr.vcxproj" Id="be0c2365-a027-460c-bffc-5c625137fc9b" />
   <Project Path="Static/Static.vcxproj" Id="ffcdb64d-bf7f-4fe0-a62c-b857af24f22f" />
   <Project Path="String/String.vcxproj" Id="9111e19f-d57a-4c36-9cb7-5ca31b2e86f1" />
   <Project Path="Template/Template.vcxproj" Id="b4042640-1317-4bc7-a2d4-915df5f613a8" />
   <Project Path="test/test.vcxproj" Id="4b97fd42-688e-4f9b-87fc-4dc3dd2d3266" />
+  <Project Path="UniquePtr/UniquePtr.vcxproj" Id="db644f24-325b-46c0-9eb7-fab14a87897d" />
+  <Project Path="ValueCategory/ValueCategory.vcxproj" Id="2e2e3479-bab9-4bec-a886-8da21859e845" />
   <Project Path="Virtual/Virtual.vcxproj" Id="f15543db-3a06-4543-a48c-ea37c346ea5b" />
 </Solution>

@@ -24,7 +24,7 @@ public:
 template<typename T>
 class Data {
 public:
-	T* operator0 > () {
+	T* operator->() {
 		return data;
 	}
 

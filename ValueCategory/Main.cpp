@@ -66,8 +66,47 @@ private:
 	char* name = nullptr;
 };
 
+// 함수 오버로딩 ( 같은 이름의 함수가 여러개 배치되는 형태)
+void use(int& value) {
+	std::cout << "void useI(int& value\n";
+}
+
+void use(int&& value) {
+	std::cout << "void useI(int&& value\n";
+}
+
+class Item {
+
+};
+
+void Test(Item& item) {
+	std::cout << "void test (Item& item)\n"; // 3. 그래서 이게 호출된다.
+}											// r-value로 받고 싶다면 forward를 사용해야한다
+void Test(Item&& item) {
+	std::cout << "void test (Item&& item)\n";
+}
+
+/*template<typename T>
+void Function(T&& value) { // 2. 여기서 value가 R-value가 들어오는데 참조가 되면서 L-value가 된다.
+	Test(value);
+}*/
+template<typename T>
+void Function(T&& value) { 
+	Test(std::forward<T>(value)); // forward를 사용함으로 L-Value, R-Value를 확인해서 제대로 넘겨준다. 
+}
 
 int main() {
+	int value = 10;
+	use(value);
+	use(std::move(value));
+
+	Item item;
+	Function(item);
+	Function(Item()); // 1. R-value로 넣는데
+/*
+	std::unique_ptr<Actor> actor1 = std::make_unique<Actor>("Actor1");
+	std::unique_ptr<Actor> actor2 = std::move(actor1);*/ 
+
 /*	std::string actor2Name = "TestActor";
 	Actor actor1("Test"); // 얘는 안됨 public에 const 붙히면 가능
 	Actor actor2(actor2Name); */
@@ -85,4 +124,6 @@ int main() {
 	// R-Value Reference (R-Value 참조)
 	// int&& rRef = count -> R-Value 참조에 L-Value 참조 못함
 	int&& rRef = 10;
+
+	
 }

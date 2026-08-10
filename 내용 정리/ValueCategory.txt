@@ -1,0 +1,4 @@
+ValueCategory
+
+int x = 10; - cpp 에선 표현식의 성질이 있음
+

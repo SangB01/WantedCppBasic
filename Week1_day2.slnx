@@ -12,6 +12,7 @@
   <Project Path="FileIO_C/FileIO_C.vcxproj" Id="3e64b16f-c284-40af-8678-3dd9daf0b7da" />
   <Project Path="ForwardDeclaration/ForwardDeclaration.vcxproj" Id="9f69e22c-65a8-4b89-a017-e5625dfbab67" />
   <Project Path="FunctionPointer/FunctionPointer.vcxproj" Id="bd4907e5-cd07-4f62-b4c3-0b1490e28913" />
+  <Project Path="Functor/Functor.vcxproj" Id="16ef1f7f-a1ee-43f1-b1db-501e64bf5eab" />
   <Project Path="OperatorOverloading/OperatorOverloading.vcxproj" Id="e5d98af0-28a3-47db-bf1c-45a3a5f69235" />
   <Project Path="Pointer/Pointer.vcxproj" Id="c08c0fd0-2f88-46c4-9d07-8ff53576d90d" />
   <Project Path="Proble,1/Proble,1.vcxproj" Id="c6d1a553-af43-4b9d-ab4d-b526f97154d1" />
